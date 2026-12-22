@@ -2,8 +2,9 @@ pipeline {
     agent any
 
     environment {
-        REGISTRY = "localhost:5000"
-        IMAGE_NAME = "abh-app"
+        PYTHON = 'C:\\Users\\HARISH KUMAR\\AppData\\Local\\Programs\\Python\\Python311\\python.exe'
+        REGISTRY = 'localhost:5000'
+        IMAGE_NAME = 'student-demo-app'
     }
 
     stages {
